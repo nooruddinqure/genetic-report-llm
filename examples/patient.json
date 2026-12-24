@@ -1,0 +1,12 @@
+{
+  "age": 34,
+  "sex": "female",
+  "problems": ["Chronic cough", "Recurrent sinus infections", "Low body weight"],
+  "diagnoses": [
+    {"date": "2024-03-02", "icd10": "J47.9", "description": "Bronchiectasis, uncomplicated"},
+    {"date": "2024-05-18", "icd10": "K86.1", "description": "Other chronic pancreatitis"}
+  ],
+  "medications": ["Azithromycin 250 mg", "Pancrelipase"],
+  "vitals": [{"date": "2024-05-18", "BMI": 17.9, "BP": "112/70"}],
+  "labs": [{"date": "2024-05-18", "name": "Sweat chloride", "value": "68 mmol/L"}]
+}

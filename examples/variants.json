@@ -1,0 +1,7 @@
+[
+  {"gene": "CFTR", "variant": "c.1521_1523del (p.Phe508del)", "acmg_class": "Pathogenic", "acmg_score": 5, "inheritance": "AR"},
+  {"gene": "CFTR", "variant": "c.350G>A (p.Arg117His)", "acmg_class": "Likely pathogenic", "acmg_score": 4, "inheritance": "AR"},
+  {"gene": "SERPINA1", "variant": "c.863A>T (p.Glu288Val)", "acmg_class": "Uncertain significance", "acmg_score": 3, "inheritance": "AR"},
+  {"gene": "TTN", "variant": "c.1000C>T", "acmg_class": "Benign", "acmg_score": 1, "inheritance": "AD"},
+  {"gene": "MYH7", "variant": "c.2000G>A", "acmg_class": "Likely benign", "acmg_score": 2, "inheritance": "AD"}
+]
